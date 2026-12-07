@@ -1,0 +1,18 @@
+# Real export data must never be committed
+*.zip
+.fbviewer/
+fixture-out/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Frontend
+.node/
+frontend/node_modules/
+src/fbviewer/static/
+
+.claude/settings.local.json
