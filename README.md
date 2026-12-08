@@ -67,3 +67,13 @@ kill <your-PID-here>    # to stop the local server
 See [CLAUDE.md](CLAUDE.md) for commands and conventions, and
 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for how it works. `scripts/check.sh` must
 pass before a change counts as done. Tests use a generated, synthetic export only.
+
+## License
+
+Copyright (C) 2026 Paul Greco. Licensed under the
+[GNU Affero General Public License v3.0 or later](LICENSE). If you distribute a modified
+version, or let others use one over a network, you must make its source available under
+the same license.
+
+This project is not affiliated with, endorsed by or sponsored by Meta Platforms, Inc.
+Facebook and Messenger are trademarks of Meta Platforms, Inc.
