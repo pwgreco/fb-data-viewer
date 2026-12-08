@@ -64,7 +64,7 @@ kill <your-PID-here>    # to stop the local server
 
 ## Development
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for commands and conventions, and
+See [CLAUDE.md](CLAUDE.md) for commands and conventions, and
 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for how it works. `scripts/check.sh` must
 pass before a change counts as done. Tests use a generated, synthetic export only.
 
