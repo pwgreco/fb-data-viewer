@@ -55,6 +55,13 @@ Videos stored compressed inside the zips are extracted the first time you play t
 a size-capped cache (10 GB by default; change it with `--video-cache-gb` or the
 `FBV_VIDEO_CACHE_GB` environment variable). Seeking is instant after that.
 
+## Stopping the process
+
+```bash
+lsof -i :8765           # to find the process id (PID)
+kill <your-PID-here>    # to stop the local server
+```
+
 ## Development
 
 See [CLAUDE.md](CLAUDE.md) for commands and conventions, and
