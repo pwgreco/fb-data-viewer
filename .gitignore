@@ -15,4 +15,6 @@ __pycache__/
 frontend/node_modules/
 src/fbviewer/static/
 
-.claude/settings.local.json
+# Local assistant config
+CLAUDE.md
+.claude/

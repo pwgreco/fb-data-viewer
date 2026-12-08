@@ -64,6 +64,13 @@ kill <your-PID-here>    # to stop the local server
 
 ## Development
 
-See [CLAUDE.md](CLAUDE.md) for commands and conventions, and
+See [CONTRIBUTING.md](CONTRIBUTING.md) for commands and conventions, and
 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for how it works. `scripts/check.sh` must
 pass before a change counts as done. Tests use a generated, synthetic export only.
+
+## License
+
+[MIT](LICENSE).
+
+This project is not affiliated with, endorsed by or sponsored by Meta Platforms, Inc.
+Facebook and Messenger are trademarks of Meta Platforms, Inc.
